@@ -13,6 +13,8 @@ import AllInvoices from "./pages/Invoices/AllInvoices";
 import Dashboard from "./pages/Dashboard/Dashboard";
 import CreateInvoice from "./pages/Invoices/CreateInvoice";
 import InvoiceDetail from "./pages/Invoices/InvoiceDetail";
+import ProtectedRoute from "./components/auth/ProtectedRoute";
+import Profile from "./pages/Profile/Profile";
 
 const App = () => {
   return (
